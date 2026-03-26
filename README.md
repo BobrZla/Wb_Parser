@@ -27,3 +27,7 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
+
+п.с.
+Чтобы ускорить парсинг можно увеличить max_workers в get_data_item.py
+Рекомендую ставить не более 100 (оптимально 30-50)
