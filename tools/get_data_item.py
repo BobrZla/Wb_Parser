@@ -6,7 +6,7 @@ from tools.models import ProductModel
 from loguru import logger
 
 
-def added_data_detail(product_models: List[ProductModel], headers: dict, max_workers: int = 10):
+def added_data_detail(product_models: List[ProductModel], headers: dict, max_workers: int = 30):
     
     def process_product(product):
         """Обработка одного товара в отдельном потоке"""
